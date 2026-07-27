@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>MiEndo — Suppression de compte et de données</title>
+<meta name="theme-color" content="#FD8BAB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+  :root{ --noir:#000;--blanc:#FFF;--gris-texte:#828282;--gris-bordure:#E6E6E6;--rose:#FD8BAB; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{ font-size:16px; }
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    font-size:14px;color:var(--noir);
+    min-height:100dvh;
+    padding:14px 0 40px;
+    background-color:#FFF7F3;
+    background-image:
+      linear-gradient(rgba(255,255,255,.80), rgba(255,255,255,.80)),
+      radial-gradient(circle, #F7A6C8 1.6px, transparent 1.6px);
+    background-size: auto, 28px 28px;
+  }
+  .entete{display:grid;grid-template-columns:36px 1fr 36px;align-items:center;padding:0 16px;margin-bottom:10px;}
+  .retour{background:none;border:none;cursor:pointer;font-size:22px;line-height:1;color:var(--noir);text-align:left;padding:4px;}
+  .titre-page{letter-spacing:-.01em;font-family:'Fraunces', serif;font-size:26px;font-weight:600;text-align:center;line-height:1.1;}
+  .contenu{ max-width:560px;margin:0 auto;padding:0 20px; }
+  .intro{color:var(--gris-texte);font-size:13.5px;text-align:center;margin-bottom:18px;line-height:1.5;}
+  h2{font-size:15px;font-weight:700;margin:20px 0 8px;font-family:'Fraunces', serif;}
+  p, li{font-size:13.5px;line-height:1.6;margin-bottom:8px;}
+  ul{padding-left:18px;}
+  li{margin-bottom:4px;}
+  a{color:var(--noir);font-weight:600;}
+  .etape{
+    background:rgba(255,255,255,.65);
+    border-radius:12px;
+    padding:14px 16px;
+    margin-bottom:10px;
+    display:flex;gap:12px;align-items:flex-start;
+  }
+  .etape .numero{
+    flex-shrink:0;width:24px;height:24px;border-radius:50%;
+    background:var(--rose);color:#fff;font-weight:700;font-size:13px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .etape p{margin-bottom:0;}
+  .liste-donnees{
+    background:rgba(255,255,255,.65);
+    border-radius:12px;
+    padding:14px 16px;
+    margin-bottom:14px;
+  }
+  .encadre{
+    background:rgba(253,139,171,.15);
+    border-radius:12px;
+    padding:16px;
+    margin:18px 0;
+    text-align:center;
+  }
+  .encadre p{margin-bottom:6px;}
+  .encadre a{display:inline-block;margin-top:6px;font-size:14px;}
+  .btn, a { transition: transform .12s ease, opacity .15s ease; -webkit-tap-highlight-color: transparent; }
+  .retour:active { transform: scale(.9); }
+  @media (prefers-reduced-motion: reduce){ * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<div class="entete">
+  <button class="retour" aria-label="Retour" onclick="history.back()">‹</button>
+  <h1 class="titre-page">Suppression de compte<br>et de données — MiEndo</h1>
+  <span></span>
+</div>
+
+<div class="contenu">
+  <p class="intro">Tu peux supprimer définitivement ton compte MiEndo et toutes tes données directement depuis l'application, en quelques secondes.</p>
+
+  <h2>Comment supprimer ton compte (dans l'app)</h2>
+
+  <div class="etape">
+    <span class="numero">1</span>
+    <p>Ouvre MiEndo et va dans l'onglet <strong>Profil</strong>.</p>
+  </div>
+  <div class="etape">
+    <span class="numero">2</span>
+    <p>Fais défiler jusqu'en bas, puis appuie sur <strong>« Supprimer mon compte et toutes mes données »</strong>.</p>
+  </div>
+  <div class="etape">
+    <span class="numero">3</span>
+    <p>Tape <strong>SUPPRIMER</strong> dans la fenêtre de confirmation pour valider. Cette action est immédiate et définitive.</p>
+  </div>
+
+  <h2>Ce qui est supprimé</h2>
+  <div class="liste-donnees">
+    <ul>
+      <li>Ton compte (adresse e-mail ou connexion Google/Apple associée)</li>
+      <li>Tout ton journal de suivi : dates de règles, douleur, fatigue, énergie, humeur, symptômes, bilans quotidiens</li>
+      <li>Tes repas et rendez-vous médicaux enregistrés</li>
+      <li>Ton espace de partage partenaire (code et données partagées), le cas échéant</li>
+      <li>Ton avatar et tes préférences de compte</li>
+    </ul>
+  </div>
+
+  <h2>Ce qui peut être conservé</h2>
+  <div class="liste-donnees">
+    <p>Les messages que tu as publiés dans l'espace Communauté ne sont pas supprimés automatiquement avec ton compte — tu peux les supprimer individuellement avant ta demande, directement depuis le fil (bouton 🗑 sur chacun de tes posts). Les sauvegardes techniques automatiques de nos hébergeurs (copies de sécurité de l'infrastructure, non consultées en usage normal) sont purgées sous 30 jours maximum après la suppression.</p>
+  </div>
+
+  <h2>Tu ne peux pas accéder à l'app ?</h2>
+  <p>Si tu ne peux pas te connecter à ton compte pour effectuer la suppression toi-même (téléphone perdu, compte bloqué...), écris-nous à l'adresse ci-dessous en précisant l'adresse e-mail associée à ton compte : nous procédons à la suppression manuellement sous quelques jours.</p>
+
+  <div class="encadre">
+    <p>Besoin d'aide pour supprimer ton compte ?</p>
+    <a href="mailto:contact.miendo@gmail.com">contact.miendo@gmail.com</a>
+  </div>
+</div>
+
+</body>
+</html>
